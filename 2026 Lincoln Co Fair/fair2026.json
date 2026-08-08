@@ -1,0 +1,1795 @@
+{
+  "fairName": "Lincoln County Fair & Rodeo",
+  "year": 2026,
+  "timeZoneIdentifier": "America/Denver",
+  "location": {
+    "name": "Afton",
+    "latitude": 42.7255,
+    "longitude": -110.9316,
+    "address": "Lincoln County Fairgrounds, Afton, WY 83110"
+  },
+  "venues": [
+    {
+      "name": "Grandstand",
+      "description": "Main event venue. Seating sections J, K, L, M, N, P and Q. Season tickets: $99 for J, K, P and Q; $119 for L and N; $139 for M.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Main Arena",
+      "description": "Open horse shows, ranch sorting, and family movie night.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Arenas",
+      "description": "4-H and FFA horse show arenas.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Lower Arena / Tent",
+      "description": "Dog show agility, showmanship and conformation.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Big Top Stage",
+      "description": "Complimentary daily entertainment, 10:00 am to 9:00 pm.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Tiny Top & West Grounds",
+      "description": "Complimentary daily entertainment on the west grounds.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Tent",
+      "description": "Livestock shows, judging, and the 4-H/FFA livestock sale.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Small Tent",
+      "description": "Meetings and smaller sessions.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Barns",
+      "description": "Livestock stalls and pens.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Barns & Tent",
+      "description": "Livestock barns and the show tent.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Rabbit/Poultry Barn",
+      "description": "Rabbit and poultry check-in and shows.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Pig Barn Scale",
+      "description": "Swine weigh-in.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Beef Barn Scale",
+      "description": "Beef weigh-in.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Sheep Barn Scale",
+      "description": "Sheep and goat weigh-in.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Scale",
+      "description": "Dairy goat vet check.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Community Building",
+      "description": "Open class exhibits and judging.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "4-H Building",
+      "description": "4-H general judging and the dog show rally and obedience.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Afton Civic Center",
+      "description": "Off-grounds venue for the 4-H fashion show.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Carnival",
+      "description": "Day passes $40 at the gate, $30 pre-sale. Wristbands end one hour before closing.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Fairgrounds",
+      "description": "General fairgrounds.",
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "name": "Downtown Afton",
+      "description": "Parade route. Registration at 2nd Ave & Washington St.",
+      "latitude": null,
+      "longitude": null
+    }
+  ],
+  "events": [
+    {
+      "id": "concert-munsick",
+      "title": "Ian Munsick in Concert",
+      "start": "2026-07-31T19:00:00-06:00",
+      "end": "2026-07-31T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "music",
+      "details": "Season ticket holders can buy special access to premium seats separately. Season tickets do not include this concert.",
+      "tickets": [
+        {
+          "label": "Premium Plus",
+          "price": 99,
+          "note": null
+        },
+        {
+          "label": "Premium",
+          "price": 89,
+          "note": null
+        },
+        {
+          "label": "Arena Standing",
+          "price": 75,
+          "note": null
+        },
+        {
+          "label": "Reserved",
+          "price": 69,
+          "note": null
+        },
+        {
+          "label": "GA Bleachers",
+          "price": 59,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "carnival-07-31",
+      "title": "Carnival Opens",
+      "start": "2026-07-31T17:00:00-06:00",
+      "end": "2026-07-31T22:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40 at the gate, or $30 pre-sale June 1 through July 30. Pick up online passes at the Carnival Ticket Booth. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "car-show",
+      "title": "Kickin' Klassic Car Show",
+      "start": "2026-08-01T12:00:00-06:00",
+      "end": "2026-08-01T16:00:00-06:00",
+      "venue": "Fairgrounds",
+      "category": "contest",
+      "details": "Registration 9:00 am to 12:00 pm. Awards at 3:30 pm.",
+      "tickets": [
+        {
+          "label": "Admission",
+          "price": null,
+          "note": null
+        }
+      ],
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "movie-night",
+      "title": "Family Movie Night in the Arena",
+      "start": "2026-08-01T19:00:00-06:00",
+      "end": "2026-08-01T21:30:00-06:00",
+      "venue": "Main Arena",
+      "category": "kids",
+      "details": "Bring your chairs and enjoy a movie on the big screen.",
+      "tickets": [
+        {
+          "label": "Admission",
+          "price": null,
+          "note": null
+        }
+      ],
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "pig-wrestling",
+      "title": "Pig Wrestling",
+      "start": "2026-08-03T19:00:00-06:00",
+      "end": "2026-08-03T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "grandstand",
+      "details": "Divisions: Pee-Wee (8 and under), Junior (9–12), Teen (13–16), Women (16+), Men (16+). $50 per team, entries closed July 27. Calcutta at the start of the event — bidders register at the table under the grandstands starting at 6:00 pm.",
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 17,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 19,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 22,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 25,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "horse-pulls",
+      "title": "Horse Pulls",
+      "start": "2026-08-04T19:00:00-06:00",
+      "end": "2026-08-04T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "grandstand",
+      "details": null,
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 17,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 19,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 22,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 25,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "freestyle-reining",
+      "title": "Freestyle Reining",
+      "start": "2026-08-05T19:00:00-06:00",
+      "end": "2026-08-05T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "grandstand",
+      "details": null,
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 7,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 9,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 12,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 15,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "prca-thu",
+      "title": "PRCA Rodeo",
+      "start": "2026-08-06T19:00:00-06:00",
+      "end": "2026-08-06T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "rodeo",
+      "details": null,
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 17,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 22,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 27,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 30,
+          "note": null
+        },
+        {
+          "label": "Family Four Pack",
+          "price": 50,
+          "note": "4 general admission tickets to Thursday's PRCA Rodeo. Save $18."
+        },
+        {
+          "label": "Rodeo Repeater",
+          "price": 50,
+          "note": "1 general admission ticket to all 3 nights of PRCA Rodeo. Save $7. (The schedule page prints $49 and the ticket page prints $50 — confirm before purchase.)"
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "parade",
+      "title": "Fair Parade",
+      "start": "2026-08-07T16:00:00-06:00",
+      "end": "2026-08-07T17:30:00-06:00",
+      "venue": "Downtown Afton",
+      "category": "general",
+      "details": "Free registration 3:00–3:45 pm at 2nd Ave & Washington St. Please bring strong tape. Prize money by category: Horse Entry $50, Motor Vehicle $50, Family $50, Children $50, Bicycle $50, Commercial $100, School $200. Scoring rubric: Theme 1–4, Creative 1–4, Appearance 1–4.",
+      "tickets": [
+        {
+          "label": "Admission",
+          "price": null,
+          "note": null
+        }
+      ],
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "pcra-fri",
+      "title": "PCRA Rodeo",
+      "start": "2026-08-07T19:00:00-06:00",
+      "end": "2026-08-07T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "rodeo",
+      "details": "Printed as \"PCRA\" in the fair book.",
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 20,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 27,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 32,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 35,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "prca-sat",
+      "title": "PRCA Rodeo",
+      "start": "2026-08-08T19:00:00-06:00",
+      "end": "2026-08-08T22:00:00-06:00",
+      "venue": "Grandstand",
+      "category": "rodeo",
+      "details": null,
+      "tickets": [
+        {
+          "label": "Tier 1",
+          "price": 20,
+          "note": "The fair book lists four prices per night without seating labels. Confirm tiers at lincolncountyfair.info."
+        },
+        {
+          "label": "Tier 2",
+          "price": 27,
+          "note": null
+        },
+        {
+          "label": "Tier 3",
+          "price": 32,
+          "note": null
+        },
+        {
+          "label": "Tier 4",
+          "price": 35,
+          "note": null
+        }
+      ],
+      "ticketURL": "https://lincolncountyfair.info/",
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-01",
+      "title": "Carnival",
+      "start": "2026-08-01T14:00:00-06:00",
+      "end": "2026-08-01T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-02",
+      "title": "Carnival",
+      "start": "2026-08-02T14:00:00-06:00",
+      "end": "2026-08-02T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-03",
+      "title": "Carnival",
+      "start": "2026-08-03T14:00:00-06:00",
+      "end": "2026-08-03T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-04",
+      "title": "Carnival",
+      "start": "2026-08-04T14:00:00-06:00",
+      "end": "2026-08-04T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-05",
+      "title": "Carnival",
+      "start": "2026-08-05T14:00:00-06:00",
+      "end": "2026-08-05T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-06",
+      "title": "Carnival",
+      "start": "2026-08-06T14:00:00-06:00",
+      "end": "2026-08-06T23:00:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-07",
+      "title": "Carnival",
+      "start": "2026-08-07T12:00:00-06:00",
+      "end": "2026-08-07T23:59:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "carnival-08-08",
+      "title": "Carnival",
+      "start": "2026-08-08T12:00:00-06:00",
+      "end": "2026-08-08T23:59:00-06:00",
+      "venue": "Carnival",
+      "category": "kids",
+      "details": "Day passes $40, or $30 pre-sale June 1 through July 30. Wristbands end one hour before closing.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "dog-rally",
+      "title": "Dog Show: Rally & Obedience",
+      "start": "2026-07-31T15:00:00-06:00",
+      "end": null,
+      "venue": "4-H Building",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "open-class-01",
+      "title": "Open Class Judging",
+      "start": "2026-08-01T09:00:00-06:00",
+      "end": null,
+      "venue": "Community Building",
+      "category": "exhibit",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "dog-agility",
+      "title": "Dog Show: Agility, Showmanship, Conformation",
+      "start": "2026-08-01T09:00:00-06:00",
+      "end": null,
+      "venue": "Lower Arena / Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "horse-4h",
+      "title": "Horse Show: 4-H/FFA",
+      "start": "2026-08-03T08:00:00-06:00",
+      "end": null,
+      "venue": "Arenas",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "open-class-03",
+      "title": "Open Class Judging",
+      "start": "2026-08-03T09:00:00-06:00",
+      "end": null,
+      "venue": "Community Building",
+      "category": "exhibit",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "4h-interview",
+      "title": "4-H General (Interview) Judging",
+      "start": "2026-08-03T10:00:00-06:00",
+      "end": "2026-08-03T12:00:00-06:00",
+      "venue": "4-H Building",
+      "category": "exhibit",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "4h-fashion",
+      "title": "4-H Fashion Show",
+      "start": "2026-08-03T15:00:00-06:00",
+      "end": null,
+      "venue": "Afton Civic Center",
+      "category": "contest",
+      "details": "The book lists this twice — once at 3:00 pm and once as \"following modeling.\"",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "livestock-in-place",
+      "title": "All Livestock in Place",
+      "start": "2026-08-03T15:00:00-06:00",
+      "end": null,
+      "venue": "Barns",
+      "category": "livestock",
+      "details": "Animals not in assigned stalls by 3:00 pm stay in trailers and weigh in last.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "swine-weigh",
+      "title": "Swine Weigh-in",
+      "start": "2026-08-03T16:00:00-06:00",
+      "end": null,
+      "venue": "Pig Barn Scale",
+      "category": "livestock",
+      "details": "Fast Passes available from July 16 at the Extension office.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "beef-weigh",
+      "title": "Beef Weigh-in",
+      "start": "2026-08-03T16:00:00-06:00",
+      "end": null,
+      "venue": "Beef Barn Scale",
+      "category": "livestock",
+      "details": "Fast Passes available from July 16 at the Extension office.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "sheep-goat-weigh",
+      "title": "Sheep/Goat Weigh-in",
+      "start": "2026-08-03T16:00:00-06:00",
+      "end": null,
+      "venue": "Sheep Barn Scale",
+      "category": "livestock",
+      "details": "Fast Passes available from July 16 at the Extension office.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "poultry-rabbit-checkin",
+      "title": "Poultry & Rabbit Check In",
+      "start": "2026-08-03T16:30:00-06:00",
+      "end": "2026-08-03T18:30:00-06:00",
+      "venue": "Rabbit/Poultry Barn",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "swine-market",
+      "title": "Swine Show: Market/Breeding Classes",
+      "start": "2026-08-04T08:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "rabbit-show",
+      "title": "Rabbit Show",
+      "start": "2026-08-04T09:00:00-06:00",
+      "end": null,
+      "venue": "Rabbit/Poultry Barn",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "poultry-show",
+      "title": "Poultry Show",
+      "start": "2026-08-04T11:00:00-06:00",
+      "end": null,
+      "venue": "Rabbit/Poultry Barn",
+      "category": "livestock",
+      "details": "The book lists this as \"following Rabbit\" — start time estimated.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "dairy-goat-vet",
+      "title": "Dairy Goat Vet Check",
+      "start": "2026-08-04T14:30:00-06:00",
+      "end": null,
+      "venue": "Scale",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "dairy-goat-show",
+      "title": "Dairy Goat Show",
+      "start": "2026-08-04T15:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "open-horse",
+      "title": "Open Horse Show",
+      "start": "2026-08-05T08:00:00-06:00",
+      "end": null,
+      "venue": "Main Arena",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "swine-showmanship",
+      "title": "Swine Show: Showmanship",
+      "start": "2026-08-05T08:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "open-horse-cutting",
+      "title": "Open Horse Show: Cutting, Reining, Cow Horse",
+      "start": "2026-08-05T09:00:00-06:00",
+      "end": null,
+      "venue": "Main Arena",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "beef-market",
+      "title": "Beef Show: Market 4-H/FFA, Showmanship",
+      "start": "2026-08-05T14:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "beef-breeding",
+      "title": "Beef Show: Breeding 4-H/FFA, Open",
+      "start": "2026-08-05T16:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": "The book lists this as \"following Mkt Beef\" — start time estimated.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "goat-show",
+      "title": "Goat Show: Market/Showmanship/Breeding",
+      "start": "2026-08-06T08:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "open-horse-sorting",
+      "title": "Open Horse Show: Ranch Sorting",
+      "start": "2026-08-06T09:00:00-06:00",
+      "end": null,
+      "venue": "Main Arena",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "sheep-show",
+      "title": "Sheep Show: Market/Showmanship/Breeding",
+      "start": "2026-08-06T11:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": "The book lists this as \"following Goat\" — start time estimated.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "4h-livestock-judging",
+      "title": "4-H Livestock Judging",
+      "start": "2026-08-06T13:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": "The book lists this as \"following sheep show\" — start time estimated.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "state-fair-meeting",
+      "title": "Mandatory 4-H State Fair Meeting",
+      "start": "2026-08-06T15:00:00-06:00",
+      "end": null,
+      "venue": "Small Tent",
+      "category": "livestock",
+      "details": "Must attend to go to State Fair. The book lists this as \"following Livestock Judging\" — start time estimated.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "round-robin",
+      "title": "Round Robin",
+      "start": "2026-08-06T16:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "meet-4h",
+      "title": "Meet Our 4-H Kids and Animals",
+      "start": "2026-08-07T13:00:00-06:00",
+      "end": "2026-08-07T15:00:00-06:00",
+      "venue": "Barns & Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "buyers-breakfast",
+      "title": "Buyers Breakfast",
+      "start": "2026-08-08T08:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "buyers-registration",
+      "title": "Buyers Registration",
+      "start": "2026-08-08T08:00:00-06:00",
+      "end": "2026-08-08T10:00:00-06:00",
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "livestock-sale",
+      "title": "4-H/FFA Livestock Sale",
+      "start": "2026-08-08T10:00:00-06:00",
+      "end": null,
+      "venue": "Tent",
+      "category": "livestock",
+      "details": null,
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "bt-fri-1000-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-07T10:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "bt-sat-1000-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-08T10:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-tue-1100-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-04T11:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "bt-thu-1100-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-06T11:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-fri-1100-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-07T11:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-sat-1100-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-08T11:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-mon-1200-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-03T12:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "bt-tue-1200-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-04T12:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "bt-wed-1200-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-05T12:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "bt-thu-1200-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-06T12:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-sat-1200-tap-classics",
+      "title": "Tap Classics",
+      "start": "2026-08-08T12:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Tap Dance Troupe"
+    },
+    {
+      "id": "bt-fri-1300-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-07T13:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-wed-1400-john-cassidy-magic",
+      "title": "John Cassidy",
+      "start": "2026-08-05T14:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Magician"
+    },
+    {
+      "id": "bt-thu-1400-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-06T14:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-fri-1400-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-07T14:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-sat-1400-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-08T14:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-mon-1500-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-03T15:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "bt-tue-1500-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-04T15:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "bt-wed-1500-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-05T15:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "bt-sat-1500-tap-classics",
+      "title": "Tap Classics",
+      "start": "2026-08-08T15:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Tap Dance Troupe"
+    },
+    {
+      "id": "bt-thu-1600-john-cassidy-magic",
+      "title": "John Cassidy",
+      "start": "2026-08-06T16:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Magician"
+    },
+    {
+      "id": "bt-fri-1600-just-khakis",
+      "title": "Just Khakis",
+      "start": "2026-08-07T16:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Soul/Pop Band"
+    },
+    {
+      "id": "bt-tue-1700-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-04T17:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "bt-wed-1700-john-cassidy-magic",
+      "title": "John Cassidy",
+      "start": "2026-08-05T17:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Magician"
+    },
+    {
+      "id": "bt-thu-1700-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-06T17:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "bt-sat-1700-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-08T17:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-mon-1800-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-03T18:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "bt-tue-1800-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-04T18:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "bt-wed-1800-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-05T18:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "bt-thu-1800-hypnotist-richard-baker",
+      "title": "Richard Baker",
+      "start": "2026-08-06T18:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Hypnotist"
+    },
+    {
+      "id": "bt-mon-1900-adult-karaoke-14--up",
+      "title": "Adult Karaoke (14 & up)",
+      "start": "2026-08-03T19:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "bt-thu-1900-adult-karaoke-14--up",
+      "title": "Adult Karaoke (14 & up)",
+      "start": "2026-08-06T19:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "bt-mon-2100-adult-karaoke-14--up",
+      "title": "Adult Karaoke (14 & up)",
+      "start": "2026-08-03T21:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "bt-thu-2100-adult-karaoke-14--up",
+      "title": "Adult Karaoke (14 & up)",
+      "start": "2026-08-06T21:00:00-06:00",
+      "end": null,
+      "venue": "Big Top Stage",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": null
+    },
+    {
+      "id": "tt-thu-1130-john-cassidy-magic",
+      "title": "John Cassidy",
+      "start": "2026-08-06T11:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Comedy Magician"
+    },
+    {
+      "id": "tt-sat-1130-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-08T11:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "tt-mon-1230-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-03T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "tt-tue-1230-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-04T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "tt-wed-1230-meredith-guy",
+      "title": "Meredith Guy",
+      "start": "2026-08-05T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Singer-Songwriter"
+    },
+    {
+      "id": "tt-thu-1230-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-06T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-fri-1230-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-07T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-sat-1230-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-08T12:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-mon-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-03T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-tue-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-04T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-wed-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-05T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-thu-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-06T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-fri-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-07T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-sat-1330-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-08T13:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-mon-1430-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-03T14:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "tt-tue-1430-vanessa-carpenter",
+      "title": "Vanessa Carpenter",
+      "start": "2026-08-04T14:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Country/Western Artist"
+    },
+    {
+      "id": "tt-thu-1430-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-06T14:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "tt-fri-1430-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-07T14:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "tt-sat-1430-mike-walker-impressionist",
+      "title": "Mike Walker",
+      "start": "2026-08-08T14:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Impressionist"
+    },
+    {
+      "id": "tt-mon-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-03T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-tue-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-04T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-wed-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-05T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-thu-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-06T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-fri-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-07T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-sat-1530-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-08T15:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-wed-1630-mark-hayward",
+      "title": "Mark Hayward",
+      "start": "2026-08-05T16:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Yo-Yo & Comedy Juggling"
+    },
+    {
+      "id": "tt-thu-1630-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-06T16:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-fri-1630-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-07T16:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-sat-1630-jeremiah-johnston",
+      "title": "Jeremiah Johnston",
+      "start": "2026-08-08T16:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "music",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Juggler & Acrobat"
+    },
+    {
+      "id": "tt-mon-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-03T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-tue-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-04T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-wed-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-05T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-thu-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-06T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-fri-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-07T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    },
+    {
+      "id": "tt-sat-1730-canine-stars",
+      "title": "Canine Stars",
+      "start": "2026-08-08T17:30:00-06:00",
+      "end": null,
+      "venue": "Tiny Top & West Grounds",
+      "category": "kids",
+      "details": "Complimentary daily entertainment. No end time published.",
+      "tickets": null,
+      "ticketURL": null,
+      "performerRole": "Stunt Dog Show"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Season tickets",
+      "body": "Admission to six nights of county fair events, plus reserved parking and online purchase. Priced by grandstand section: $99 for J, K, P and Q; $119 for L and N; $139 for M. The Ian Munsick concert is not included, though season ticket holders can buy special access to premium concert seats separately."
+    },
+    {
+      "title": "Ticket packages",
+      "body": "Rodeo Repeater — one general admission ticket to all three nights of PRCA rodeo. Family Four Pack $50 — four general admission tickets to Thursday's PRCA rodeo, two adults and two kids, a $18 saving. The book prints the Rodeo Repeater price as $49 on the schedule page and $50 on the ticket page."
+    },
+    {
+      "title": "Carnival",
+      "body": "Friday July 31, 5:00 pm to 10:00 pm. Saturday August 1 through Thursday August 6, 2:00 pm to 11:00 pm. Friday August 7 and Saturday August 8, 12:00 pm to midnight. Pre-sale day passes $30 from June 1 to July 30, regular day passes $40. Pick up online passes at the Carnival Ticket Booth. Wristbands end one hour before closing. Prices subject to change without notice."
+    },
+    {
+      "title": "Prohibited on the grounds",
+      "body": "Pets, bicycles, scooters, skateboards, alcohol, smoking and vaping, and glass containers are prohibited on the grounds. The RV park is excluded from this rule."
+    },
+    {
+      "title": "Camping",
+      "body": "Dry camping is allowed only at the west end of the fairgrounds. Space is limited and must be reserved with Clay Larson at 307-887-0204 before paying online, along with the trailer release form. $25 per night for 4-H and FFA members, $35 per night for the public. Reservations open July 1. Trailers may be parked starting Wednesday July 29 at 7:00 am."
+    },
+    {
+      "title": "Entries",
+      "body": "Online entries run June 1 through July 29 at lincolncountyfair.info. Livestock entries close at midnight on Wednesday July 29; late livestock entries carry a $100 per family fee. Open class animal entry fee is $5."
+    },
+    {
+      "title": "Premiums",
+      "body": "Premium cash is distributed Wednesday through Saturday, 11:00 am to 6:00 pm, at the payout window by the fair board office. Premiums not picked up are forfeited. No checks are mailed."
+    },
+    {
+      "title": "Contacts",
+      "body": "Livestock: Joe Mackey 307-723-1940, Leonard Wilford 307-885-4362. Livestock Show Coordinator: Taylee Stoker Thomas 307-774-8080. 4-H: Shar Perry 307-885-3132, Deborah Peavler 307-828-4092. FFA: Victor Hardesty 307-880-2924. Grounds: Clay Larson 307-887-0204."
+    }
+  ]
+}
